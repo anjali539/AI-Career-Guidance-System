@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Career Guidance</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='index1.css') }}">
+
+</head>
+
+<body>
+
+<div class="navbar">
+<h2>Career.ly</h2>
+
+<ul>
+<li>HOME</li>
+<li>SERVICES</li>
+<li>ABOUT US</li>
+<li>CONTACT</li>
+<li><a href="{{ url_for('login') }}">LOG OUT</a></li>
+</ul>
+
+</div>
+
+<div class="hero">
+
+<div class="content">
+
+<h1>Intelligent Career Guidance System</h1>
+
+<h3>Hi, {{ username }}!</h3>
+
+<p>
+Discover yourself,<br>
+Take the test to find the perfect role for you after Engineering
+</p>
+
+<a href="/test">
+<button class="btn">Get Started</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

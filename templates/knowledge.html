@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Knowledge Network Page</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(90deg,#5f2c82,#49a09d);
+margin:0;
+padding:0;
+}
+
+.container{
+width:80%;
+margin:auto;
+background:white;
+padding:30px;
+margin-top:50px;
+border-radius:10px;
+}
+
+h1{
+text-align:center;
+color:#5f2c82;
+}
+
+.career-buttons{
+text-align:center;
+margin-bottom:30px;
+}
+
+.career-buttons button{
+padding:10px 15px;
+margin:5px;
+border:none;
+background:#5f2c82;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.career-buttons button:hover{
+background:#3d1c54;
+}
+
+#description{
+margin-top:20px;
+font-size:16px;
+line-height:1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Knowledge Network</h1>
+
+<div class="career-buttons">
+
+<button onclick="showCareer('aiml')">AI ML Specialist</button>
+
+<button onclick="showCareer('datascience')">Data Scientist</button>
+
+<button onclick="showCareer('cyber')">Cyber Security</button>
+
+<button onclick="showCareer('software')">Software Developer</button>
+
+<button onclick="showCareer('database')">Database Administrator</button>
+
+</div>
+
+<div id="description">
+
+<p>Click any career above to see details.</p>
+
+</div>
+
+</div>
+
+<script>
+
+function showCareer(career){
+
+let text="";
+
+if(career=="aiml"){
+text="AI/ML Specialist develops machine learning models and intelligent systems. They work with Python, data analysis and algorithms.";
+}
+
+else if(career=="datascience"){
+text="Data Scientists analyze large datasets to find patterns and insights using Python, statistics and machine learning.";
+}
+
+else if(career=="cyber"){
+text="Cyber Security Specialists protect systems and networks from cyber attacks, hacking and data breaches.";
+}
+
+else if(career=="software"){
+text="Software Developers design and build applications, websites and software systems using programming languages.";
+}
+
+else if(career=="database"){
+text="Database Administrators manage and maintain databases, ensuring data security, performance and backup.";
+}
+
+document.getElementById("description").innerHTML=text;
+
+}
+
+</script>
+
+</body>
+</html>

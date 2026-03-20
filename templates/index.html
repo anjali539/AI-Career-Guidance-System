@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career.ly</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Career.ly</div>
+        <ul class="nav-links">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">SERVICES</a></li>
+            <li><a href="#">ABOUT US</a></li>
+            <li><a href="#">CONTACT US</a></li>
+            <!--li><a href="#">LOGIN</a></li-->
+            <!--li><a href="login.html">LOGIN</a></li-->
+            <!--li><a href="register.html">REGISTER</a></li-->
+            <li><a href="{{ url_for('login') }}">LOGIN</a></li>
+            <li><a href="{{ url_for('register') }}">REGISTER</a></li>
+            <!--li><a href="#">REGISTER</a></li-->
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Hi,</h2>
+            <h1>Your Career Path Begins Here</h1>
+            <p>We Create Beautiful Experiences That Drive Successful Careers.</p>
+            <button class="btn">Get Started!</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+    <div class="about-container">
+        
+        <div class="about-text">
+            <h2>About Career.ly</h2>
+            <p>
+                Education seekers get a personalised experience on our site,
+                based on educational background and career interest,
+                enabling them to make well informed course and career decisions.
+                The decision making is empowered with easy access to detailed
+                information on career choices, courses, exams, colleges,
+                admission criteria, eligibility, placement statistics,
+                rankings, reviews, scholarships, latest updates etc.
+            </p>
+        </div>
+        <div class="about-images">
+            <img src="{{ url_for('static', filename='image1.jpg') }}" class="img-top">
+            <!--img src="{{ url_for('static', filename='image2.jpg') }}" class="img-bottom"-->   
+        </div>
+    </section>
+
+    <section class="contact-banner">
+    <div class="contact-overlay">
+        <h2>Contact Us</h2>
+        <p>Help us to get to know you.</p>
+        <button class="contact-btn">Contact Us Now</button>
+    </div>
+</section>
+</body>
+</html>

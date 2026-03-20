@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Career Result</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='index1.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Hey! The top job roles that matched your skills</h2>
+
+<h3>You can be a great:</h3>
+
+<div class="bar">
+<p>{{c1}}</p>
+<div class="progress"><div class="fill" style="width:80%"></div></div>
+</div>
+
+<div class="bar">
+<p>{{c2}}</p>
+<div class="progress"><div class="fill" style="width:70%"></div></div>
+</div>
+
+<div class="bar">
+<p>{{c3}}</p>
+<div class="progress"><div class="fill" style="width:65%"></div></div>
+</div>
+
+<br>
+
+<h2>Recommended Career</h2>
+<p>{{c1}}</p>
+
+<br>
+
+<h3>Skills You Should Learn</h3>
+<ul>
+{% for course in learning %}
+<li>{{course}}</li>
+{% endfor %}
+</ul>
+
+<br>
+
+<h3>Companies Hiring</h3>
+
+<ul>
+{% for company in companies %}
+<li>{{company}}</li>
+{% endfor %}
+</ul>
+
+<br>
+
+<h3>Career Roadmap</h3>
+
+<ol>
+{% for step in roadmap %}
+<li>{{step}}</li>
+{% endfor %}
+</ol>
+
+<br>
+
+<p class="more-info">
+To know more about these job roles 
+<a href="/knowledge">click here!</a>
+</p>
+
+</div>
+
+</body>
+</html>
